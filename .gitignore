@@ -1,0 +1,28 @@
+# Secrets and credentials
+.env
+**/token.json
+**/credentials.json
+
+# Node dependencies and build
+**/node_modules/
+**/build/
+**/dist/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+
+# Agent outputs and local logs
+**/extracted_topics.json
+**/generated_notes/
+outputs/
+
+# OS files
+.DS_Store
+Thumbs.db
